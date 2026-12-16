@@ -11,3 +11,7 @@ git clone <repo-url> && cd demo-proj && cat app.txt
 ```
 
 Команда выведет содержимое файла `app.txt` с демонстрационными данными.
+
+## License
+
+MIT
